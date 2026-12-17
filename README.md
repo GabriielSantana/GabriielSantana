@@ -15,6 +15,8 @@ Busco oportunidades de **suporte, analista de sistemas/TI e infraestrutura** (j�
 
 **[SaaS de agendamento](https://github.com/GabriielSantana/SaaS_Sistema_de_Agendamento)** — sistema completo de agendamentos com front-end em React 19 + Vite e back-end em Express + PostgreSQL, com autenticação JWT, pagamentos via Stripe, calendários, gráficos e notificações.
 
+**[TI Suporte — Automação e Diagnóstico](https://github.com/GabriielSantana/ti-suporte-automacao)** — scripts Python e PowerShell de inventário e diagnóstico de rede, consultas SQL e troubleshooting documentado, com testes automatizados e CI no GitHub Actions.
+
 ## Tecnologias
 
 `React` `Next.js` `TypeScript` `JavaScript` `Node.js` `Express` `PostgreSQL` `Python` `HTML/CSS` `Tailwind` `Git/GitHub`
